@@ -130,7 +130,7 @@ section { padding: clamp(64px, 9vw, 120px) 0; }
 .figure-note { font-size: 14px; color: var(--muted); }
 
 /* numbers */
-.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: var(--line); border-radius: var(--radius); overflow: hidden; }
+.numbers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; background: var(--line); border-radius: var(--radius); overflow: hidden; }
 .num { background: var(--paper); padding: 32px 26px; }
 .num b { display: block; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 800; color: var(--indigo); letter-spacing: -.03em; line-height: 1; margin-bottom: 10px; }
 .num span { color: var(--muted); font-size: 15px; }
@@ -273,6 +273,7 @@ section:not(.indigo) .journey li::before { color: var(--leaf); }
   .split.rev > :first-child { order: 0; }
   .page-hero .sketch-wrap { max-width: 200px; margin: 0; }
   .numbers { grid-template-columns: repeat(2, 1fr); }
+  .numbers .num:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .cards, .press-grid, .cards.four, .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .timeline { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
   .footer-cols { grid-template-columns: repeat(2, 1fr); }
