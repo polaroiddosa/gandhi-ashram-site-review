@@ -58,8 +58,12 @@ mark.tbc { background: none; color: inherit; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
 .brand { display: flex; flex-shrink: 0; align-items: center; gap: 12px; text-decoration: none; color: var(--indigo); }
 .brand .logo { height: 50px; width: auto; }
-.brand .brand-en { border-left: 1px solid var(--line); padding-left: 12px; line-height: 1.25; }
-.footer-logo { width: 300px; max-width: 100%; height: auto; background: #fff; border-radius: 14px; padding: 12px 16px; margin-bottom: 20px; }
+.brand-name { font-size: 20px; font-weight: 800; white-space: nowrap; }
+.brand-tag { font-size: 12px; font-weight: 600; color: var(--leaf); white-space: nowrap; margin-top: 3px; }
+.footer-mark { flex-shrink: 1; margin-bottom: 20px; }
+.site-footer .footer-mark .logo { height: 72px; }
+.footer-mark .brand-name { color: #fff; font-size: 28px; }
+.footer-mark .brand-tag { color: #b9e3c4; font-size: 14px; white-space: normal; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-ml { font-family: var(--font-ml); font-weight: 800; font-size: 22px; color: var(--indigo); }
 .brand-en { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--leaf); }
@@ -287,8 +291,14 @@ section:not(.indigo) .journey li::before { color: var(--leaf); }
 }
 @media (max-width: 640px) {
   body { font-size: 16px; }
+  .brand { gap: 10px; }
   .brand .logo { height: 40px; }
-  .brand .brand-en { display: none; }
+  .brand-name { font-size: 17px; }
+  .brand-tag { font-size: 10.5px; }
+  .footer-mark .brand-name { font-size: 22px; }
+  .site-footer .footer-mark .logo { height: 56px; }
+  .footer-mark .brand-tag { font-size: 12px; }
+  .footer-contact a { font-size: 1.1rem; overflow-wrap: anywhere; }
   .tabs { grid-template-columns: repeat(2, 1fr); }
   .journey { grid-template-columns: repeat(2, 1fr); }
   .zones { grid-template-columns: 1fr; }
