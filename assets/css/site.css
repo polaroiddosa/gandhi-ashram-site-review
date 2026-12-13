@@ -217,6 +217,9 @@ section:not(.indigo) .journey li::before { color: var(--leaf); }
 .quote { text-align: center; }
 .quote blockquote { margin: 0 auto; max-width: 30ch; font-size: clamp(1.6rem, 3.4vw, 2.6rem); font-weight: 700; line-height: 1.25; letter-spacing: -.02em; color: var(--indigo-deep); }
 .quote cite { display: block; margin-top: 20px; font-style: normal; color: var(--muted); font-size: 15px; }
+.quote-photo { margin: 0; }
+.quote-photo img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.quote-photo figcaption { font-size: 14px; color: var(--muted); padding-top: 10px; }
 
 /* lists & misc */
 .checklist { list-style: none; padding: 0; margin: 0; }
