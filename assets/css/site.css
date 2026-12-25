@@ -166,6 +166,10 @@ section:not(.indigo) .journey li::before { color: var(--leaf); }
 .card h3 { margin-bottom: .4em; }
 .card p { color: var(--muted); font-size: 16px; }
 .card .link-arrow { margin-top: auto; }
+.read-list { list-style: none; padding: 0; margin: 0; }
+.read-list li { padding: 12px 0; border-top: 1px solid var(--line); }
+.read-list a { display: block; color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.read-list span { display: block; font-size: 14px; color: var(--muted); }
 .cards.four { grid-template-columns: repeat(4, 1fr); }
 .cards.two { grid-template-columns: repeat(2, 1fr); }
 .cards.gallery { grid-template-columns: 1.4fr 1fr; align-items: start; }
